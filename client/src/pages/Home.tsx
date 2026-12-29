@@ -143,7 +143,7 @@ export default function Home() {
                 <div><Check size={16} aria-hidden="true" /><span>Rápido, seguro e responsivo</span></div>
                 <div><Check size={16} aria-hidden="true" /><span>Alojamento gratuito</span></div>
               </div>
-              <p className="included-panel__note">O alojamento está incluído sem custos. O domínio próprio e serviços externos, se necessários, poderão ter custos.</p>
+              <p className="included-panel__note">O alojamento é gratuito. O registo do domínio não está incluído no preço e poderá ter um custo adicional.</p>
             </div>
           </div>
         </section>
