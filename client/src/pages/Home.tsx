@@ -44,7 +44,7 @@ export default function Home() {
                 <div className="hero-starting-price">
                   <span className="hero-starting-price__line" aria-hidden="true" />
                   <span>Soluções a partir de</span>
-                  <strong>€ 200</strong>
+                  <strong>€ 150</strong>
                 </div>
               </div>
               <FeaturedProjectShowcase />
@@ -61,7 +61,7 @@ export default function Home() {
             <div className="capabilities__intro"><span>PAGEUP SITES</span><strong>Presença digital com intenção.</strong></div>
             <div className="capability"><Smartphone size={18} aria-hidden="true" /><span>Responsivo em todos os ecrãs</span></div>
             <div className="capability"><ShieldCheck size={18} aria-hidden="true" /><span>Rápido e seguro</span></div>
-            <div className="capability"><Globe2 size={18} aria-hidden="true" /><span>Alojamento na Vercel</span></div>
+            <div className="capability"><Globe2 size={18} aria-hidden="true" /><span>Alojamento gratuito</span></div>
           </div>
         </section>
 
@@ -137,12 +137,11 @@ export default function Home() {
               <div className="included-panel__heading">
                 <p className="eyebrow"><span className="eyebrow__spark" />EM TODAS AS SOLUÇÕES</p>
                 <h3>O essencial para publicar o seu website.</h3>
-                <p>Alojamento e publicação incluídos, com um website rápido e adaptado a diferentes ecrãs.</p>
+                <p>Alojamento gratuito, com um website rápido e adaptado a diferentes ecrãs.</p>
               </div>
               <div className="included-panel__items">
                 <div><Check size={16} aria-hidden="true" /><span>Rápido, seguro e responsivo</span></div>
-                <div><Check size={16} aria-hidden="true" /><span>Alojamento gratuito na Vercel</span></div>
-                <div><Check size={16} aria-hidden="true" /><span>Publicação com GitHub</span></div>
+                <div><Check size={16} aria-hidden="true" /><span>Alojamento gratuito</span></div>
               </div>
               <p className="included-panel__note">O alojamento está incluído sem custos. O domínio próprio e serviços externos, se necessários, poderão ter custos.</p>
             </div>

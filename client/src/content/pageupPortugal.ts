@@ -110,7 +110,7 @@ export const portfolio: Project[] = [
 export const plans: Plan[] = [
   {
     name: "Landing page",
-    price: "200",
+    price: "150",
     label: "Presença objectiva",
     description: "Uma página única para apresentar a sua oferta com clareza.",
     features: [
@@ -119,11 +119,11 @@ export const plans: Plan[] = [
       "Ideal para campanhas e captação",
     ],
     message:
-      "Olá! Tenho interesse na landing page da PageUp Sites Portugal, por € 200. Podemos conversar?",
+      "Olá! Tenho interesse na landing page da PageUp Sites Portugal, por € 150. Podemos conversar?",
   },
   {
     name: "OnePage",
-    price: "300",
+    price: "250",
     label: "Página única",
     description:
       "Uma página completa para apresentar a sua empresa, organizada em até seis secções.",
@@ -133,21 +133,21 @@ export const plans: Plan[] = [
       "Design rápido, seguro e responsivo",
     ],
     message:
-      "Olá! Tenho interesse no plano OnePage da PageUp Sites Portugal, por € 300. Podemos conversar?",
+      "Olá! Tenho interesse no plano OnePage da PageUp Sites Portugal, por € 250. Podemos conversar?",
   },
   {
     name: "Website institucional",
-    price: "500",
+    price: "400",
     label: "Presença completa",
     description:
       "Até seis páginas para apresentar a empresa, os serviços e facilitar o contacto.",
     features: [
       "Até 6 páginas completas",
       "Design responsivo e SEO de base",
-      "Alojamento gratuito na Vercel",
+      "Alojamento gratuito",
     ],
     message:
-      "Olá! Tenho interesse no website institucional da PageUp Sites Portugal, por € 500. Podemos conversar?",
+      "Olá! Tenho interesse no website institucional da PageUp Sites Portugal, por € 400. Podemos conversar?",
     featured: true,
   },
 ];
